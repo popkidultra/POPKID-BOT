@@ -5,9 +5,9 @@ services:
     plan: free
     region: oregon
     branch: main
-    buildCommand: npm install --omit=dev --no-audit --no-fund
+    buildCommand: npm install --omit=dev --no-audit --no-fund --prefer-offline --loglevel=error
     startCommand: node index.js
-    healthCheckPath: /
+    healthCheckPath: /ping
     envVars:
       - key: NODE_VERSION
         value: 22.12.0
