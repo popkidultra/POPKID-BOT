@@ -5,6 +5,7 @@ services:
     plan: free
     region: oregon
     branch: main
+    autoDeploy: true
     buildCommand: npm install --omit=dev --no-audit --no-fund --prefer-offline --loglevel=error
     startCommand: node index.js
     healthCheckPath: /ping
@@ -14,6 +15,8 @@ services:
       - key: NODE_OPTIONS
         value: --max-old-space-size=384
       - key: SESSION_ID
+        sync: false
+      - key: SELF_URL
         sync: false
       - key: OCR_API_KEY
         sync: false
