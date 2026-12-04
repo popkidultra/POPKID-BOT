@@ -5,40 +5,38 @@
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node index.js",
+    "start": "node --max-old-space-size=256 index.js",
     "bot": "node index.js"
   },
   "author": "Popkid",
   "license": "MIT",
   "private": true,
   "engines": {
-    "node": ">=22.0.0"
+    "node": ">=20.0.0"
   },
-  "keywords": [
-    "whatsapp-bot",
-    "baileys",
-    "popkid"
-  ],
+  "keywords": ["whatsapp-bot", "baileys", "popkid"],
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@hapi/boom": "^10.0.1",
     "@whiskeysockets/baileys": "^7.0.0-rc13",
+    "ab-downloader": "^1.0.0",
     "acrcloud": "^1.4.0",
-    "axios": "^1.6.8",
     "adm-zip": "^0.5.16",
+    "axios": "^1.6.8",
     "chalk": "^4.1.2",
     "cheerio": "^1.0.0",
-    "form-data": "^4.0.0",
     "dotenv": "^17.2.3",
+    "fluent-ffmpeg": "^2.1.2",
+    "form-data": "^4.0.0",
     "gifted-btns": "^1.0.0",
-    "jimp": "^1.6.1",
-    "sharp": "^0.35.3",
     "node-fetch": "^2.7.0",
     "pino": "^8.17.0",
-    "play-dl": "^1.9.7",
     "qrcode": "^1.5.1",
     "wa-sticker-formatter": "^4.4.4",
-    "yt-search": "^2.10.4",
-    "fluent-ffmpeg": "^2.1.2"
+    "yt-search": "^2.10.4"
+  },
+  "optionalDependencies": {
+    "jimp": "^1.6.1",
+    "sharp": "^0.34.0"
   }
 }
