@@ -5,8 +5,8 @@
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
-    "start": "node --max-old-space-size=128 index.js",
-    "bot": "node --max-old-space-size=128 index.js"
+    "start": "node --max-old-space-size=384 index.js",
+    "bot": "node --max-old-space-size=384 index.js"
   },
   "author": "Popkid",
   "license": "MIT",
@@ -14,23 +14,30 @@
   "engines": {
     "node": ">=20.0.0"
   },
-  "keywords": ["whatsapp-bot", "baileys", "popkid"],
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "popkid"
+  ],
   "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@hapi/boom": "^10.0.1",
-    "@whiskeysockets/baileys": "^7.0.0-rc13",
-    "ab-downloader": "^1.0.0",
+    "@whiskeysockets/baileys": "7.0.0-rc.13",
     "acrcloud": "^1.4.0",
     "adm-zip": "^0.5.16",
-    "axios": "^1.6.8",
+    "axios": "^1.7.9",
     "chalk": "^4.1.2",
     "cheerio": "^1.0.0",
     "dotenv": "^17.2.3",
-    "fluent-ffmpeg": "^2.1.2",
+    "fluent-ffmpeg": "^2.1.3",
     "form-data": "^4.0.0",
     "gifted-btns": "^1.0.0",
+    "jimp": "^1.6.0",
     "node-fetch": "^2.7.0",
     "pino": "^8.17.0",
-    "qrcode": "^1.5.1",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.33.5",
+    "wa-sticker-formatter": "^4.4.4",
     "yt-search": "^2.10.4"
   }
 }
