@@ -10,6 +10,8 @@
   },
   "dependencies": {
     "@whiskeysockets/baileys": "7.0.0-rc.9",
+    "adm-zip": "^0.6.1",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.5",
     "pino": "^9.6.0"
   },
