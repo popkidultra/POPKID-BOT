@@ -9,7 +9,7 @@
     "dev": "node --watch index.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "github:xhclintohn/Baileys#test",
+    "@whiskeysockets/baileys": "^7.0.0-rc13",
     "adm-zip": "^0.6.1",
     "axios": "^1.22.0",
     "dotenv": "^16.4.5",
