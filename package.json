@@ -10,11 +10,16 @@
   },
   "dependencies": {
     "@whiskeysockets/baileys": "^7.0.0-rc13",
-    "adm-zip": "^0.6.1",
+   "adm-zip": "^0.6.1",
     "axios": "^1.22.0",
     "dotenv": "^16.4.5",
+    "node-fetch": "^2.7.0",
     "pino": "^9.6.0",
-    "sharp": "^0.34.0"
+    "sharp": "^0.34.0",
+    "yt-search": "^2.13.1"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0"
   },
   "engines": {
     "node": ">=20"
